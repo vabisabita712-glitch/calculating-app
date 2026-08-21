@@ -1,0 +1,6 @@
+{
+  "name": "কোল্ড স্টোরেজ হিসাব (Cold Storage Ledger)",
+  "description": "আলু কোল্ড স্টোরেজের শ্রমিকদের দৈনিক হাজিরা, আনলোডিং, খালাসি, ভাগা ও অগ্রিম হিসাবের মোবাইল অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
